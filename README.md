@@ -19,7 +19,7 @@ I do not present myself as the author of the programming languages used in these
 
 ## Selected work
 
-1. **[Pianificatore Turni](https://github.com/MBRP95/PianificatoreTurni)** — shift, rest, overtime, leave and PAR planning, with Excel reporting. [Live page](https://mbrp95.github.io/PianificatoreTurni/).
+1. **[Pianificatore Turni](https://github.com/MBRP95/PianificatoreTurni)** — shift, rest, overtime, leave and PTO planning, with Excel reporting. [Live page](https://mbrp95.github.io/PianificatoreTurni/).
 2. **[Smart Key Holder](https://github.com/MBRP95/SmartKeyHolder)** — a physical alarm interface for Home Assistant: hang the key to arm, take it to disarm.
 3. **[Preventivatore Energia](https://github.com/MBRP95/Preventivatore)** — electricity and gas quotations for store use. [Live page](https://mbrp95.github.io/Preventivatore/).
 4. **[Device Proposer](https://github.com/MBRP95/ListinoSmartphones)** — guided smartphone recommendation; the proposal only includes models the store is allowed to sell. [Live page](https://mbrp95.github.io/ListinoSmartphones/).
