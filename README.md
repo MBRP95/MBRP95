@@ -6,6 +6,8 @@ I use that combination to understand a requirement, choose what a tool must do, 
 
 **Portfolio:** [mbrp95.github.io](https://mbrp95.github.io/)
 
+**CV:** [Italiano (PDF)](https://mbrp95.github.io/cv/Maria_Beatriz_Ragucci_Polato_IT.pdf) · [English (PDF)](https://mbrp95.github.io/cv/Maria_Beatriz_Ragucci_Polato_EN.pdf)
+
 I am looking at roles such as Inside Sales Engineer, Technical Sales Specialist, Application Specialist, Sales Support Engineer and technical customer support.
 
 ## How I work
